@@ -1,7 +1,7 @@
 # Reception Invitation
 
-Digital wedding reception invitation for **Deepak Krishna B & Nivedha K S** — Sunday, 24 January 2027, 6:00 PM onwards, Monalakshmi Mahal, GST Road, Acharapakkam.
+Digital wedding reception invitation for **Nivedha K S & Deepak Krishna B** — Sunday, 24 January 2027, 6:00 PM onwards, Monalakshmi Mahal, GST Road, Acharapakkam.
 
-Single static page (`index.html`): tap-to-open palace doors, peacock/feather royal theme, D & N monogram, countdown, map link and add-to-calendar. Deployed with GitHub Pages.
+Single static page (`index.html`), mobile-first (shown in a phone-sized frame on wide screens): peacock-feather rosette cover with a tap-to-open animation, blurred peacock-feather background, N & D monogram, scroll progress bar, collapsible section navigation, countdown, map link and an add-to-calendar `.ics` with reminders (1 week, 1 day, 3 hours, 1 hour) and the map link. Deployed with GitHub Pages from `main`.
 
 Edit venue/time/map link in `index.html` (search for `Monalakshmi`).
